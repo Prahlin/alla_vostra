@@ -17,6 +17,7 @@ mob/assets/tutorial/smiley-got-it-storyboard/smooth/sprite_frame_*.png
 dist/
 build/
 web-build/
+/tmp/
 
 # Logs
 *.log
