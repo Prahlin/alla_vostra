@@ -46,6 +46,7 @@
     "plugins": [
       "expo-router",
       "expo-font",
+      "./plugins/with-ios-scene-lifecycle",
       "./plugins/with-android-blank-native-splash",
       [
         "@stripe/stripe-react-native",

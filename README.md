@@ -128,6 +128,19 @@ npm run web
 npx expo-doctor
 ```
 
+#### Fresh iPhone Simulator build on the M3
+
+Use Xcode with the standard iOS Simulator runtime, Node.js, and CocoaPods. The iOS 27 SDK requires a UIKit scene at startup. The Expo config plugin declares the scene, starts React Native in its window, and raises older CocoaPods resource bundle targets to the app's existing minimum iOS version. Expo applies these settings when it generates the iOS project. [Apple’s UIKit scene lifecycle guide](https://developer.apple.com/documentation/uikit/transitioning-to-the-uikit-scene-based-life-cycle)
+
+From the `mob` directory of a fresh checkout or a temporary copy with its dependencies installed:
+
+```bash
+npx expo prebuild --platform ios
+open ios/AllaVostra.xcworkspace
+```
+
+In Xcode, select an iPhone simulator and choose **Product → Run**. Start Metro with `npx expo start --dev-client` from the same `mob` directory and connect the development build to the URL shown in Expo. **Browse Grazingboards** is the expected first app screen. Use a temporary copy when you need to regenerate an existing `ios` directory and preserve any manual Xcode changes there.
+
 ### Backend
 
 ```bash
