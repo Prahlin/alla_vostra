@@ -4,20 +4,31 @@ PROJECT_DIR="$(cd "$(dirname "$0")" && pwd)"
 WEB_OUTPUT_FILE="$PROJECT_DIR/alla_vostra_WEB_PROJECT_SNAPSHOT.txt"
 APP_OUTPUT_FILE="$PROJECT_DIR/alla_vostra_APP_PROJECT_SNAPSHOT.txt"
 
+case "$#:${1:-}" in
+  0:|1:--app-only) ;;
+  *)
+    echo "Usage: $0 [--app-only]" >&2
+    exit 2
+    ;;
+esac
+
 echo "Generating separate project snapshots..."
 echo "Project directory: $PROJECT_DIR"
-echo "Web snapshot: $WEB_OUTPUT_FILE"
 echo "App snapshot: $APP_OUTPUT_FILE"
+if [ "$#" -eq 0 ]; then
+  echo "Web snapshot: $WEB_OUTPUT_FILE"
+fi
 echo ""
 
 write_header() {
   local output_file="$1"
   local snapshot_type="$2"
+  local displayed_directory="${3:-$PROJECT_DIR}"
 
   cat > "$output_file" <<EOF
 alla_vostra ${snapshot_type} PROJECT SNAPSHOT
 Generated: $(date)
-Project directory: $PROJECT_DIR
+Project directory: $displayed_directory
 
 IMPORTANT INSTRUCTIONS FOR CHATGPT & CODEX:
 1. Read this entire snapshot before giving code edits.
@@ -79,16 +90,10 @@ print_file() {
 }
 
 write_app_snapshot() {
-  write_header "$APP_OUTPUT_FILE" "APP / MOBILE"
-
-  find "$PROJECT_DIR/mob" \
-    -type d -name node_modules -prune -o \
-    -path "$PROJECT_DIR/mob/node_modules" -prune -o \
-    -path "$PROJECT_DIR/mob/.expo" -prune -o \
-    -path "$PROJECT_DIR/mob/.cache" -prune -o \
-    -path "$PROJECT_DIR/mob/.metro" -prune -o \
-    -path "$PROJECT_DIR/mob/.turbo" -prune -o \
-    -print | sort >> "$APP_OUTPUT_FILE"
+  local tracked_files
+  tracked_files=$(git -C "$PROJECT_DIR" ls-files --deduplicate -- mob/) || return 1
+  write_header "$APP_OUTPUT_FILE" "APP / MOBILE" "." || return 1
+  printf '%s\n' "$tracked_files" >> "$APP_OUTPUT_FILE"
 
   cat >> "$APP_OUTPUT_FILE" <<EOF
 
@@ -121,8 +126,11 @@ EOF
     "$PROJECT_DIR/mob/utils/openPaymentLink.js" \
     "$PROJECT_DIR/mob/data/products.js" \
     "$PROJECT_DIR/mob/app.json" \
+    "$PROJECT_DIR/mob/plugins/with-ios-scene-lifecycle.js" \
+    "$PROJECT_DIR/mob/plugins/ios-scene-delegate.swift" \
     "$PROJECT_DIR/mob/package.json" \
-    "$PROJECT_DIR/mob/babel.config.js"
+    "$PROJECT_DIR/mob/babel.config.js" \
+    "$PROJECT_DIR/README.md"
   do
     print_file "$APP_OUTPUT_FILE" "$file"
   done
@@ -134,12 +142,9 @@ EOF
 NOT INCLUDED IN APP SNAPSHOT
 ============================================================
 
-The app snapshot intentionally excludes generated/cache/runtime directories:
-- any node_modules directory under mob/
-- mob/.expo
-- mob/.cache
-- mob/.metro
-- mob/.turbo
+The mobile file tree lists Git-tracked paths under mob/. It excludes local
+files such as generated native projects, build outputs, caches, and local
+environment files. The source section contains selected development files.
 
 EOF
 }
@@ -235,15 +240,21 @@ The mobile app now has its own separate snapshot:
 EOF
 }
 
-write_app_snapshot
-write_web_snapshot
+write_app_snapshot || exit 1
+if [ "$#" -eq 0 ]; then
+  write_web_snapshot || exit 1
+fi
 
 echo "Done."
 echo ""
 echo "Snapshots created here:"
 echo "$APP_OUTPUT_FILE"
-echo "$WEB_OUTPUT_FILE"
+if [ "$#" -eq 0 ]; then
+  echo "$WEB_OUTPUT_FILE"
+fi
 echo ""
 echo "Open them with:"
 echo "open \"$APP_OUTPUT_FILE\""
-echo "open \"$WEB_OUTPUT_FILE\""
+if [ "$#" -eq 0 ]; then
+  echo "open \"$WEB_OUTPUT_FILE\""
+fi
