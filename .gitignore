@@ -29,7 +29,6 @@ pnpm-debug.log*
 # Environment files
 .env
 .env.*
-!.env.example
 
 # Private launch/tester materials
 private/
@@ -47,3 +46,5 @@ venv/
 .vscode/
 .vercel
 .env*
+!.env.example
+/Icon?
