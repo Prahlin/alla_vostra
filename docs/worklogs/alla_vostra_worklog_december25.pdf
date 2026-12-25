@@ -1,0 +1,346 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 5 /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Title (Alla Vostra Mobile App Work Log - December 25, 2026) /Subject (Alla Vostra December 25 2026 iOS startup integration, local backend testing, snapshot preservation, and branch cleanup.) /Author (OpenAI Codex) /Creator (Codex standard-library PDF generator) /Producer (Codex standard-library PDF generator) /CreationDate (D:20261225125817-05'00') /ModDate (D:20261225125817-05'00') >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5558 >>
+stream
+BT /F1 16.2 Tf 1 0 0 1 57.84 733.00 Tm (Alla Vostra Mobile App Work Log - December 25, 2026) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 57.84 707.40 Tm (Compiled summary for Friday, December 25, 2026 - focus: verified U.S. Eastern time, review of the complete Alla) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 57.84 694.50 Tm (Vostra worklog archive, integration of the iPhone simulator startup fix, local backend testing, preservation of two) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 57.84 681.60 Tm (uncommitted snapshots, and consolidation of the repository onto main.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 57.84 660.90 Tm (The session began with a review of the mobile and web snapshots. It ended with one clean checkout, one branch) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 57.84 648.00 Tm (on GitHub, and two verified backup copies outside the repository.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 57.84 627.30 Tm (The local clock checked with TZ=America/New_York reported Friday, December 25, 2026 at approximately 12:56) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 57.84 614.40 Tm (PM EST, with a UTC offset of -0500.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 57.84 593.70 Tm (This record continues from alla_vostra_worklog_december2.pdf and its archive commit e0d0f72. It covers the) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 57.84 580.80 Tm (intervening December 19 simulator work and the December 25 integration through a6de747.) Tj ET
+BT /F1 13.5 Tf 1 0 0 1 57.84 555.60 Tm (Source Material Reviewed) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 536.00 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 536.00 Tm (Extracted the full text of all 73 pre-existing PDFs under docs/worklogs with pdftotext. The archive spans May 11) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 523.10 Tm (through December 2, 2026. All 414 pages used the 612 by 792 point U.S. Letter format, and the extraction) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 510.20 Tm (yielded 168,483 words.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 490.70 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 490.70 Tm (Reviewed the early website records for the shared header, responsive product layouts, shop pricing, and) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 477.80 Tm (navigation. The May and June records also documented the move to Expo Router and the progression from the) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 464.90 Tm (shared cart to the staged checkout.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 445.40 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 445.40 Tm (Followed the July and August records through delivery scheduling, card entry, wallet payments, PayPal) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 432.50 Tm (approval, order confirmation, Android testing, and the five-step tutorial. These records explain the separate) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 419.60 Tm (roles of the native client and the backend during checkout.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 400.10 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 400.10 Tm (Revisited the September and October worklogs for physical-device testing, Stripe webhook processing,) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 387.20 Tm (Postmark notifications, Play Store promotion, TestFlight, and the corrected App Store screenshots. Checked) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 374.30 Tm (the December 1 release record against DEPLOYMENT_LOG.md.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 354.80 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 354.80 Tm (Used the December 2 PDF as the immediate reference for page size, Helvetica text, hanging hyphen bullets,) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 341.90 Tm (section order, page footers, and the closing artifact description. The two previous December worklogs each) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 329.00 Tm (occupied five pages.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 309.50 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 309.50 Tm (Inspected README.md, the archive README, the deployment log, the project snapshots, and the Git history) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 296.60 Tm (for both review branches. Compared the recorded simulator results with the source changes and the local test) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 283.70 Tm (results from this session.) Tj ET
+BT /F1 13.5 Tf 1 0 0 1 57.84 259.70 Tm (Baseline Status Before December 25) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 240.10 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 240.10 Tm (The December 2 cleanup had removed obsolete image assets and the old snapshot-script backup. The) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 227.20 Tm (subsequent worklog commit e0d0f72 was the common starting point for the backend and iOS branches.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 207.70 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 207.70 Tm (The primary folder at /Users/prahlin/gh/alla_vostra was on ci/backend-tests at 18e8b28. Its only uncommitted) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 194.80 Tm (edits were the mobile and web snapshots. Local main still pointed to e0d0f72.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 175.30 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 175.30 Tm (The separate alla-vostra-ios-review worktree held fix/ios-simulator-startup at 7fe0668. Its two commits covered) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 162.40 Tm (the startup correction and a revised mobile snapshot workflow.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 142.90 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 142.90 Tm (Pull request 6 proposed a GitHub Actions workflow for the existing backend tests. The billing lock blocked) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 130.00 Tm (Actions, and the user had placed the pull request on hold while the iOS fix was reviewed.) Tj ET
+BT /F1 7.5 Tf 1 0 0 1 51.84 23.00 Tm (Alla Vostra Mobile App Work Log - December 25, 2026 | Page 1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 5919 >>
+stream
+BT /F1 13.5 Tf 1 0 0 1 57.84 728.50 Tm (Goals for December 25) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 708.90 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 708.90 Tm (Check GitHub first for the startup fix. Proceed only with the expected branch tips and a clean iOS review) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 696.00 Tm (worktree, preserving both reviewed commits and the primary folder's local snapshots.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 676.50 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 676.50 Tm (Bring the primary checkout onto main, retain the existing backend tests, and include only the revised ignore) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 663.60 Tm (rules and both fresh project snapshots in the consolidation commit.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 644.10 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 644.10 Tm (Verify the generated records for local paths and sensitive content, run the tests locally, and confirm the pushed) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 631.20 Tm (commit before closing the workflow proposal.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 611.70 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 611.70 Tm (Obtain approval before removing the review worktree or deleting either branch. Verify the remaining branch, the) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 598.80 Tm (primary checkout, and both backup copies after cleanup.) Tj ET
+BT /F1 13.5 Tf 1 0 0 1 57.84 574.80 Tm (Work Completed - iPhone Simulator Startup and M3 Validation) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 555.20 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 555.20 Tm (Reviewed the December 19 implementation in commit 6084db3. The fresh iOS build needed a UIKit scene for) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 542.30 Tm (startup with the iOS 27 SDK. The Expo configuration now registers a plugin that applies the required changes) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 529.40 Tm (during prebuild.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 509.90 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 509.90 Tm (The plugin declares a single application scene in Info.plist and adjusts the generated Swift AppDelegate. It) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 497.00 Tm (saves the process launch options until the scene connects, then starts React Native in the window supplied by) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 484.10 Tm (that scene.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 464.60 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 464.60 Tm (The Swift scene delegate passes incoming URLs and browsing activities to the existing application handlers. It) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 451.70 Tm (handles links received during a cold start as well as those delivered after the app has opened.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 432.20 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 432.20 Tm (The plugin also adjusts CocoaPods resource bundle targets below the app's existing iOS 15.1 minimum. The) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 419.30 Tm (December 19 build record identified 18 affected settings. The plugin checks the generated AppDelegate) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 406.40 Tm (template before applying its changes.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 386.90 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 386.90 Tm (The README now describes the fresh iPhone Simulator build from mob, including Expo prebuild, the) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 374.00 Tm (AllaVostra Xcode workspace, Metro in development-client mode, and Browse Grazingboards as the expected) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 361.10 Tm (first screen.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 341.60 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 341.60 Tm (The December 19 record confirms that the regenerated build reached that screen on the iPhone 17 Simulator.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 328.70 Tm (The native Android app also launched on the standard phone emulator, and all 12 shared backend tests) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 315.80 Tm (passed.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 296.30 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 296.30 Tm (Each simulator completed one $69.55 Stripe test payment in the isolated Alla Vostra M3 QA sandbox. Those) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 283.40 Tm (two results belong to the December 19 test session. Today's testing covered the local backend suite.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 263.90 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 263.90 Tm (The earlier device results were recorded in the commit message and README. The day's integration checks) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 251.00 Tm (used the reviewed source, branch history, and current backend tests as separate evidence.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 231.50 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 231.50 Tm (The follow-up commit 7fe0668 added the optional --app-only mode to read_project.sh. It replaced the mobile) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 218.60 Tm (workstation inventory with Git-tracked paths and included the scene plugin, Swift delegate, and rebuild) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 205.70 Tm (instructions.) Tj ET
+BT /F1 13.5 Tf 1 0 0 1 57.84 181.70 Tm (Work Completed - GitHub Fast-Forward and Snapshot Preservation) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 162.10 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 162.10 Tm (The initial request covered only the two reviewed iOS commits. The user asked to stop if the fix was already on) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 149.20 Tm (main, either ref had moved, or the review worktree was dirty.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 129.70 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 129.70 Tm (Compared GitHub main with 7fe0668 before changing any refs. The comparison showed the reviewed branch) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 116.80 Tm (exactly two commits ahead of e0d0f72, with zero commits behind. The local review worktree had no pending) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 103.90 Tm (changes.) Tj ET
+BT /F1 7.5 Tf 1 0 0 1 51.84 23.00 Tm (Alla Vostra Mobile App Work Log - December 25, 2026 | Page 2) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 5939 >>
+stream
+BT /F1 9.65 Tf 1 0 0 1 64.84 733.00 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 733.00 Tm (Verified the remote tips and pushed from the review worktree with an explicit check on the expected main) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 720.10 Tm (commit. GitHub advanced from e0d0f72 to 7fe0668, preserving 6084db3 and 7fe0668 in sequence.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 700.60 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 700.60 Tm (Confirmed the GitHub comparison then showed identical tips. The primary checkout remained on) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 687.70 Tm (ci/backend-tests with its two snapshot edits during this first operation.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 668.20 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 668.20 Tm (Before consolidation, checked GitHub again. Both main and fix/ios-simulator-startup pointed to 7fe0668, and) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 655.30 Tm (ci/backend-tests pointed to 18e8b28. The backend branch contained a proposed workflow and the ignore-rule) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 642.40 Tm (changes.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 622.90 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 622.90 Tm (Copied the two edited snapshots to /private/tmp/alla-vostra-snapshots.6OoR5Srk. Compared each copy byte) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 610.00 Tm (for byte with its original and recorded SHA-256 hashes before restoring the two tracked files in the primary) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 597.10 Tm (checkout.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 577.60 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 577.60 Tm (The backup mobile snapshot measured 4,395,899 bytes and the web snapshot measured 318,174 bytes. Both) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 564.70 Tm (copies were kept outside the repository throughout the branch changes.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 545.20 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 545.20 Tm (Switched the primary folder to main and fast-forwarded it to 7fe0668. The previously ignored macOS Icon file) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 532.30 Tm (appeared in status while the older ignore rules were active. Applying the intended rules returned it to ignored) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 519.40 Tm (status.) Tj ET
+BT /F1 13.5 Tf 1 0 0 1 57.84 495.40 Tm (Work Completed - Local Testing and Project Snapshot Refresh) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 475.80 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 475.80 Tm (Compared the backend branch with its original base. Commit 7a90bd2 proposed running the tests with Node.js) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 462.90 Tm (20 on GitHub. Commit 18e8b28 refined the local ignore rules. The five test files and the test command already) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 450.00 Tm (existed on main.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 430.50 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 430.50 Tm (Applied the .gitignore patch from 18e8b28. It added /tmp/ and /Icon? and moved the !.env.example exception) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 417.60 Tm (below the broader .env* rule so the example files stay eligible for tracking.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 398.10 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 398.10 Tm (Verified the resulting .gitignore matched the backend branch exactly. The existing server test files stayed in) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 385.20 Tm (place. The proposed .github/workflows/backend-tests.yml file remained outside main.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 365.70 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 365.70 Tm (Ran bash read_project.sh from the repository root with no arguments. The mobile output listed 238 tracked) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 352.80 Tm (paths and contained 26 source sections. Both scene files appeared in the inventory and in the numbered) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 339.90 Tm (source.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 320.40 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 320.40 Tm (The refreshed web snapshot captured the current version of read_project.sh, including the no-argument path) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 307.50 Tm (that produces both records. The optional app-only path remained available for future mobile-only updates.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 288.00 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 288.00 Tm (Verified the mobile source section contained the Swift delegate and JavaScript configuration plugin in full. The) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 275.10 Tm (mobile snapshot differed from the reviewed version only in its generation timestamp.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 255.60 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 255.60 Tm (The web generator listed ignored files and absolute workstation paths. Limited the inventory to 331 tracked files) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 242.70 Tm (and their parent directories, removed 1,377 local paths, and used repository-relative names. The generator) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 229.80 Tm (itself stayed at the reviewed version.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 210.30 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 210.30 Tm (The first inventory adjustment normalized carriage returns in some embedded HTML. Regenerated both) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 197.40 Tm (snapshots and repeated the adjustment using byte-preserving reads and writes. Checked all 51 embedded) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 184.50 Tm (sections against the numbered source files on disk.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 165.00 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 165.00 Tm (Verified the web source section included the updated ignore rules and the current snapshot script. The updated) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 152.10 Tm (inventory also reflected the worklog archive under docs/worklogs and the removal of obsolete assets) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 139.20 Tm (documented on December 2.) Tj ET
+BT /F1 7.5 Tf 1 0 0 1 51.84 23.00 Tm (Alla Vostra Mobile App Work Log - December 25, 2026 | Page 3) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 5954 >>
+stream
+BT /F1 9.65 Tf 1 0 0 1 64.84 733.00 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 733.00 Tm (Reviewed the two inventories and searched the text for credential patterns, private keys, local environment) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 720.10 Tm (files, and workstation paths. The final records contained no matching sensitive values. The tracked) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 707.20 Tm (environment examples appeared as filenames.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 687.70 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 687.70 Tm (Ran npm --prefix server test. All 12 tests passed, including delivery dates, service areas, tax calculation,) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 674.80 Tm (PayPal metadata, email delivery, webhook body handling, CORS, and rate limiting. The subsequent JavaScript) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 661.90 Tm (syntax checks passed.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 642.40 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 642.40 Tm (Reviewed the staged diff. Git flagged trailing tabs on numbered blank lines in the web snapshot. Kept those) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 629.50 Tm (tabs because they came directly from the numbering utility and the comparison confirmed the corresponding) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 616.60 Tm (source lines.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 597.10 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 597.10 Tm (Committed .gitignore and both snapshots together as a6de747. A normal push advanced GitHub main from) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 584.20 Tm (7fe0668. The remote comparison showed one new commit and exactly the three intended files.) Tj ET
+BT /F1 13.5 Tf 1 0 0 1 57.84 560.20 Tm (Work Completed - Pull Request Closure and Branch Cleanup) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 540.60 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 540.60 Tm (Confirmed the pushed commit had a single parent, 7fe0668. The GitHub comparison listed the same three) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 527.70 Tm (paths as the local commit. The backend test suite and the reviewed startup implementation remained intact.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 508.20 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 508.20 Tm (Posted a note on PR 6 explaining the decision to test locally while the billing lock blocks GitHub Actions.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 495.30 Tm (Recorded the passing test count and the consolidation commit, then closed the pull request without merging) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 482.40 Tm (the workflow.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 462.90 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 462.90 Tm (Confirmed the primary VS Code folder was on main. Compared both local snapshots with the committed files at) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 450.00 Tm (HEAD and origin/main. Each matched byte for byte.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 430.50 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 430.50 Tm (After explicit approval, checked all local and remote branch tips again. Inspected the review folder for untracked) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 417.60 Tm (and ignored files, including empty directories. Its 569 tracked files accounted for the entire checkout.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 398.10 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 398.10 Tm (Removed the clean alla-vostra-ios-review worktree with Git's ordinary worktree removal command. Deleted) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 385.20 Tm (both GitHub branches in one atomic push guarded by their expected commit IDs.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 365.70 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 365.70 Tm (Deleted the local branches fix/ios-simulator-startup and ci/backend-tests after verifying their tips again. The) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 352.80 Tm (backend branch required forced local deletion because its workflow commit had been deliberately left out of) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 339.90 Tm (main.) Tj ET
+BT /F1 13.5 Tf 1 0 0 1 57.84 315.90 Tm (Validation and Checks Performed) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 296.30 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 296.30 Tm (Verified the Eastern date independently of commit timestamps. Confirmed the 73 prior PDFs were readable) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 283.40 Tm (and checked the latest report's page dimensions, title, body spacing, indentation, and footer before preparing) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 270.50 Tm (this document.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 251.00 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 251.00 Tm (Confirmed the final GitHub branch listing contained only refs/heads/main at) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 238.10 Tm (a6de74750ff47bdd26963148826989f5af6031e4. The local branch listing showed only main, tracking) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 225.20 Tm (origin/main at the same commit.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 205.70 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 205.70 Tm (Verified the primary checkout was clean before creating this worklog. The worktree list contained only) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 192.80 Tm (/Users/prahlin/gh/alla_vostra, and the former review directory was absent.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 173.30 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 173.30 Tm (Recomputed both backup hashes after branch deletion. The mobile copy matched) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 160.40 Tm (684299cb0a911dca6ac7130a00384481c5a19afbdf5e973d49b54a689550db27 and the web copy matched) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 147.50 Tm (56b06786b075ddb2cf80525430944823867510c4cd7ade38dc322df5a6ebb897.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 128.00 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 128.00 Tm (Reopened this PDF, extracted the text, checked its metadata and page count, and rendered each page to) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 115.10 Tm (inspect line wrapping, footer placement, and section continuity.) Tj ET
+BT /F1 7.5 Tf 1 0 0 1 51.84 23.00 Tm (Alla Vostra Mobile App Work Log - December 25, 2026 | Page 4) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 5356 >>
+stream
+BT /F1 13.5 Tf 1 0 0 1 57.84 728.50 Tm (Files and Artifacts Touched) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 708.90 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 708.90 Tm (mob/app.json, mob/plugins/with-ios-scene-lifecycle.js, mob/plugins/ios-scene-delegate.swift, and README.md) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 696.00 Tm (entered main through the reviewed December 19 startup commit.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 676.50 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 676.50 Tm (read_project.sh and the earlier mobile snapshot entered main through 7fe0668. Today's consolidation) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 663.60 Tm (refreshed both project records and updated .gitignore.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 644.10 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 644.10 Tm (alla_vostra_APP_PROJECT_SNAPSHOT.txt and alla_vostra_WEB_PROJECT_SNAPSHOT.txt contain the) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 631.20 Tm (current source selections and inventories. The separate backup copies preserve the original local edits from) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 618.30 Tm (before the checkout switch.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 598.80 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 598.80 Tm (docs/worklogs/alla_vostra_worklog_december25.pdf records this session separately from the three-file) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 585.90 Tm (consolidation commit.) Tj ET
+BT /F1 13.5 Tf 1 0 0 1 57.84 561.90 Tm (External Account, Store, and Release Context) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 542.30 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 542.30 Tm (GitHub PR 6 is closed. Local testing remains the chosen workflow while the billing lock blocks Actions. No) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 529.40 Tm (Actions rerun or billing change occurred during the session.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 509.90 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 509.90 Tm (The deployment record still identifies App Store version 1.0 with binary 1.0.4 build 4 and Google Play version) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 497.00 Tm (1.0.4 with version code 5. The session involved no deployment, store upload, or release.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 477.50 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 477.50 Tm (The M3 sandbox payments establish simulator checkout behavior. Production charging on the public iOS) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 464.60 Tm (binary still requires separate verification under the payment conditions documented in) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 451.70 Tm (DEPLOYMENT_LOG.md.) Tj ET
+BT /F1 13.5 Tf 1 0 0 1 57.84 427.70 Tm (Follow-up Context) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 408.10 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 408.10 Tm (Keep the startup plugin and Swift delegate together when changing the generated iOS project. Check the) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 395.20 Tm (prebuild output against the documented scene configuration if the Expo template changes.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 375.70 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 375.70 Tm (For a fresh iPhone Simulator build, follow the prebuild instructions in README.md. Use a temporary copy) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 362.80 Tm (when regenerating an existing native project that contains manual Xcode changes.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 343.30 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 343.30 Tm (Use main as the starting point for subsequent changes. Run the existing backend tests locally from the) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 330.40 Tm (repository root with npm --prefix server test.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 310.90 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 310.90 Tm (When refreshing the web snapshot, check its inventory for local paths and retain the original source line) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 298.00 Tm (endings. The mobile snapshot already uses tracked paths.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 278.50 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 278.50 Tm (Preserve the two original backup copies separately from the refreshed snapshots. Review this worklog) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 265.60 Tm (independently if adding it to Git under the established archive convention.) Tj ET
+BT /F1 13.5 Tf 1 0 0 1 57.84 241.60 Tm (Output Artifact) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 222.00 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 222.00 Tm (Generated PDF: alla_vostra_worklog_december25.pdf.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 202.50 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 202.50 Tm (Location: docs/worklogs/ beside the 73 pre-existing Alla Vostra worklogs.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 183.00 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 183.00 Tm (Title: Alla Vostra Mobile App Work Log - December 25, 2026.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 163.50 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 163.50 Tm (Subject: Alla Vostra December 25 2026 iOS startup integration, local backend testing, snapshot preservation,) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 150.60 Tm (and branch cleanup.) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 64.84 131.10 Tm (-) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 131.10 Tm (This record closes with main synchronized at a6de747, PR 6 closed, the review worktree removed, and both) Tj ET
+BT /F1 9.65 Tf 1 0 0 1 77.84 118.20 Tm (original snapshot backups verified.) Tj ET
+BT /F1 7.5 Tf 1 0 0 1 51.84 23.00 Tm (Alla Vostra Mobile App Work Log - December 25, 2026 | Page 5) Tj ET
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000141 00000 n 
+0000000238 00000 n 
+0000000646 00000 n 
+0000000772 00000 n 
+0000006381 00000 n 
+0000006507 00000 n 
+0000012477 00000 n 
+0000012604 00000 n 
+0000018595 00000 n 
+0000018723 00000 n 
+0000024729 00000 n 
+0000024857 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R /Info 4 0 R >>
+startxref
+30265
+%%EOF
