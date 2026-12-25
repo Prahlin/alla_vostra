@@ -17,6 +17,7 @@ mob/assets/tutorial/smiley-got-it-storyboard/smooth/sprite_frame_*.png
 dist/
 build/
 web-build/
+/tmp/
 
 # Logs
 *.log
@@ -28,7 +29,6 @@ pnpm-debug.log*
 # Environment files
 .env
 .env.*
-!.env.example
 
 # Private launch/tester materials
 private/
@@ -46,3 +46,5 @@ venv/
 .vscode/
 .vercel
 .env*
+!.env.example
+/Icon?
